@@ -1,0 +1,41 @@
+{
+  "name": "fieldstamp-batch-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "server": "tsx server/index.ts",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test src/utils/reconcile.test.ts src/utils/jpegMeta.test.ts src/utils/exifMutate.test.ts src/utils/tokenLocate.test.ts src/utils/boxExpand.test.ts src/utils/dedupeExtras.test.ts src/utils/ocrPreprocess.test.ts src/utils/xlsxParse.test.ts src/utils/match.test.ts src/utils/zipClone.test.ts src/utils/flagsReport.test.ts src/utils/heuristicOcr.test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "express": "^4.21.2",
+    "jszip": "^3.10.1",
+    "piexifjs": "^1.0.6",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sharp": "^0.35.6",
+    "tesseract.js": "^7.0.0",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.17.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "fieldstamp-turbo-experimental",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node ../node_modules/vite/bin/vite.js --host 127.0.0.1",
+    "server": "node ../node_modules/tsx/dist/cli.mjs server/index.ts",
+    "build": "node ../node_modules/typescript/bin/tsc --noEmit && node ../node_modules/vite/bin/vite.js build",
+    "preview": "node ../node_modules/vite/bin/vite.js preview --host 127.0.0.1",
+    "typecheck": "node ../node_modules/typescript/bin/tsc --noEmit",
+    "test": "node --import tsx --test src/utils/reconcile.test.ts src/utils/jpegMeta.test.ts src/utils/exifMutate.test.ts src/utils/tokenLocate.test.ts src/utils/boxExpand.test.ts src/utils/dedupeExtras.test.ts src/utils/ocrPreprocess.test.ts src/utils/xlsxParse.test.ts src/utils/match.test.ts src/utils/zipClone.test.ts src/utils/flagsReport.test.ts src/utils/heuristicOcr.test.ts",
+    "test:server": "node --import tsx --test server/gpuOcr.test.ts"
+  }
+}
