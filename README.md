@@ -2,6 +2,10 @@
 
 Start here when you have a correction sheet and the original archive. Check one exported copy against its source before processing the whole batch. To inspect watermark text with local OCR, see [FieldStamp OCR](https://github.com/priyanshubishtme/fieldstamp-ocr).
 
+**Where to start**
+
+Start with two sample photos and a correction sheet. Match the filenames, verify dates and coordinates, then compare the exported copies with the originals. Keep the source archive unchanged.
+
 Batch-corrects GPS, timestamp and accuracy watermarks plus EXIF on field survey photos, driven by a ZIP of originals and an Excel correction sheet.
 
 EXIF editing here is a derivative re-stamp: edited outputs are new files with updated metadata and watermark pixels, while the original photos in the source ZIP stay untouched.
@@ -73,3 +77,7 @@ src/components/{UploadStrip,Gallery,EditorModal,Filters,LogTerminal,StatusBar,Fl
 src/demo/generateBatch.ts
 server/index.ts
 ```
+
+## Code reuse
+
+The [MIT license](LICENSE) applies to original source code contributed by Priyanshu Bisht and participating collaborators who authorized this license. This grant excludes third-party code, artwork, media, fonts, model weights, datasets, personal documents and branding. Existing notices and attribution requirements remain in effect.
