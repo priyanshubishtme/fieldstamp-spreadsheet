@@ -1,4 +1,6 @@
-# FieldStamp Batch Studio
+# FieldStamp · Spreadsheet corrections
+
+Start here when you have a correction sheet and the original archive. Check one exported copy against its source before processing the whole batch. To inspect watermark text with local OCR, see [FieldStamp OCR](https://github.com/priyanshubishtme/fieldstamp-ocr).
 
 Batch-corrects GPS, timestamp and accuracy watermarks plus EXIF on field survey photos, driven by a ZIP of originals and an Excel correction sheet.
 
